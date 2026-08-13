@@ -1,0 +1,582 @@
+/* ==========================================================================
+   INNER PAGES — shared section styles
+   Used by travel.html, charter.html, wisata.html, tentang.html, kontak.html
+   ========================================================================== */
+
+/* ---------- Benefit / keunggulan row (reused snippet of "Kenapa Harus Wolu") ---------- */
+.benefits {
+  padding: 80px 0;
+  background: var(--c-cream);
+}
+.benefits__head { max-width: 640px; }
+.benefits__head .eyebrow { color: var(--c-green-secondary); }
+.benefits__head h2 { margin-top: 10px; }
+.benefits__head p { margin-top: 14px; opacity: 0.78; }
+
+.benefits-grid {
+  margin-top: 42px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+}
+.benefit-card {
+  background: var(--c-white);
+  border: 1px solid rgba(15,61,46,0.08);
+  border-radius: var(--radius-md);
+  padding: 26px 24px;
+  box-shadow: var(--shadow-card);
+}
+.benefit-card__icon {
+  width: 48px; height: 48px;
+  border-radius: 50%;
+  background: var(--c-green-primary);
+  color: var(--c-gold);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 20px;
+}
+.benefit-card h3 {
+  margin-top: 16px;
+  font-family: var(--font-body);
+  font-weight: 700;
+  font-size: 16.5px;
+}
+.benefit-card p { margin-top: 6px; font-size: 14px; opacity: 0.72; }
+
+@media (max-width: 860px) {
+  .benefits-grid { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 560px) {
+  .benefits-grid { grid-template-columns: 1fr; }
+}
+
+/* ---------- Split section (image + copy), reusable for service explainer blocks ---------- */
+.split {
+  padding: 90px 0;
+  background: var(--c-green-primary);
+  color: var(--text-on-dark);
+}
+.split.alt { background: var(--c-cream); color: var(--text-body); }
+.split__grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 56px;
+  align-items: center;
+}
+.split__media { border-radius: var(--radius-lg); overflow: hidden; aspect-ratio: 4/3; }
+.split__media img { width: 100%; height: 100%; object-fit: cover; }
+.split__copy .eyebrow { color: var(--c-gold); }
+.split.alt .eyebrow { color: var(--c-green-secondary); }
+.split__copy h2 { margin-top: 12px; }
+.split.alt h2 { color: var(--c-dark); }
+.split:not(.alt) h2 { color: var(--c-white); }
+.split__copy p { margin-top: 16px; opacity: 0.82; max-width: 50ch; }
+.split__copy ul { margin-top: 22px; display: grid; gap: 12px; }
+.split__copy ul li { display: flex; gap: 10px; align-items: flex-start; font-size: 15px; }
+.split__copy ul li svg { flex-shrink: 0; margin-top: 3px; color: var(--c-gold); }
+.split__copy .btn { margin-top: 26px; }
+.split__grid.reverse .split__media { order: 2; }
+
+@media (max-width: 900px) {
+  .split__grid { grid-template-columns: 1fr; }
+  .split__grid.reverse .split__media { order: 0; }
+}
+
+/* ---------- Offer / package cards grid (sub-layanan, jenis paket wisata) ---------- */
+.offers {
+  padding: 90px 0;
+  background: var(--c-cream);
+}
+.offers__head { max-width: 640px; }
+.offers__head .eyebrow { color: var(--c-green-secondary); }
+.offers__head h2 { margin-top: 10px; }
+.offers__head p { margin-top: 14px; opacity: 0.78; }
+
+.offers-grid {
+  margin-top: 42px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 26px;
+}
+.offer-card {
+  background: var(--c-white);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  box-shadow: var(--shadow-card);
+  display: flex;
+  flex-direction: column;
+}
+.offer-card__media { aspect-ratio: 4/3; }
+.offer-card__media img { width: 100%; height: 100%; object-fit: cover; }
+.offer-card__body { padding: 22px 22px 26px; display: flex; flex-direction: column; flex: 1; }
+.offer-card h3 { font-family: var(--font-body); font-weight: 700; font-size: 18px; }
+.offer-card p { margin-top: 8px; font-size: 14.5px; opacity: 0.75; flex: 1; }
+.offer-card .btn { margin-top: 18px; align-self: flex-start; }
+.offer-card__meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-top: 10px;
+  font-size: 13.5px;
+  color: rgba(23,34,30,0.65);
+}
+.offer-card__price {
+  font-weight: 700;
+  color: var(--c-green-secondary);
+}
+
+@media (max-width: 900px) {
+  .offers-grid { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 560px) {
+  .offers-grid { grid-template-columns: 1fr; }
+}
+
+/* ---------- Promo (Travel) ---------- */
+.promo {
+  padding: 80px 0;
+  background: var(--c-cream);
+}
+.promo__head { max-width: 640px; margin-bottom: 36px; }
+.promo__head .eyebrow { color: var(--c-green-secondary); }
+.promo__head h2 { margin-top: 10px; }
+
+.promo-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+}
+.promo-card {
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  box-shadow: var(--shadow-card);
+  aspect-ratio: 3/4;
+  background: var(--c-white);
+}
+.promo-card img { width: 100%; height: 100%; object-fit: cover; display: block; }
+
+@media (max-width: 900px) {
+  .promo-grid { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 560px) {
+  .promo-grid {
+    grid-auto-flow: column;
+    grid-auto-columns: minmax(180px, 1fr);
+    grid-template-columns: none;
+    overflow-x: auto;
+    scroll-snap-type: x proximity;
+    padding-bottom: 4px;
+  }
+  .promo-card { scroll-snap-align: start; }
+}
+
+/* ---------- Harga (Travel) ---------- */
+.pricing {
+  padding: 80px 0;
+  background: var(--c-green-primary);
+  color: var(--text-on-dark);
+}
+.pricing__head { max-width: 640px; }
+.pricing__head .eyebrow { color: var(--c-gold); }
+.pricing__head h2 { color: var(--c-white); margin-top: 10px; }
+.pricing__head p { margin-top: 14px; color: rgba(239,235,221,0.78); }
+
+.pricing-grid {
+  margin-top: 40px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+}
+.price-card {
+  background: var(--c-cream);
+  border-radius: var(--radius-md);
+  padding: 24px 22px;
+  box-shadow: var(--shadow-card);
+  text-align: center;
+}
+.price-card h3 {
+  font-size: 15.5px;
+  font-weight: 600;
+  color: var(--text-body);
+}
+.price-card .price-card__price {
+  display: block;
+  margin-top: 10px;
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--c-green-secondary);
+}
+
+@media (max-width: 900px) {
+  .pricing-grid { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 560px) {
+  .pricing-grid { grid-template-columns: 1fr; }
+}
+
+/* ---------- Jadwal (Travel) ---------- */
+.schedule {
+  padding: 80px 0;
+  background: var(--c-cream);
+}
+.schedule__head { max-width: 640px; }
+.schedule__head .eyebrow { color: var(--c-green-secondary); }
+.schedule__head h2 { margin-top: 10px; }
+.schedule__head p { margin-top: 14px; opacity: 0.78; }
+
+.schedule__layout {
+  margin-top: 40px;
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  gap: 28px;
+  align-items: start;
+}
+
+.schedule__picker {
+  background: var(--c-white);
+  border-radius: var(--radius-md);
+  padding: 24px;
+  box-shadow: var(--shadow-card);
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  position: sticky;
+  top: calc(var(--nav-height) + 20px);
+}
+.schedule__picker label {
+  font-size: 13px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--c-green-secondary);
+}
+.schedule__picker select {
+  padding: 13px 14px;
+  border-radius: var(--radius-sm);
+  border: 1.5px solid rgba(15,61,46,0.18);
+  background: var(--c-cream);
+  color: var(--text-body);
+  font-family: var(--font-body);
+  font-size: 15px;
+  font-weight: 500;
+}
+.schedule__picker select:focus { border-color: var(--c-green-secondary); }
+
+.schedule__table-wrap {
+  background: var(--c-white);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-card);
+  overflow: hidden;
+  overflow-x: auto;
+}
+.schedule__note {
+  padding: 12px 20px 0;
+  font-size: 12.5px;
+  color: var(--c-green-secondary);
+  font-weight: 500;
+}
+.schedule-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+.schedule-table th, .schedule-table td {
+  text-align: left;
+  padding: 14px 20px;
+  font-size: 14.5px;
+}
+.schedule-table thead th {
+  background: var(--c-green-primary);
+  color: var(--c-gold-light);
+  font-weight: 600;
+  font-size: 12.5px;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+.schedule-table tbody tr:nth-child(even) { background: var(--c-cream); }
+.schedule-table tbody td { color: var(--text-body); font-weight: 500; }
+.schedule-table tbody td:first-child { font-weight: 700; color: var(--c-green-secondary); }
+.schedule-table__empty td {
+  text-align: center;
+  padding: 32px 20px;
+  color: rgba(23,34,30,0.55);
+  font-weight: 400;
+}
+
+@media (max-width: 780px) {
+  .schedule__layout { grid-template-columns: 1fr; }
+  .schedule__picker { position: static; flex-direction: row; align-items: center; flex-wrap: wrap; }
+  .schedule__picker label { width: 100%; }
+  .schedule__picker select { flex: 1; min-width: 180px; }
+  .schedule-table th, .schedule-table td { padding: 12px 14px; font-size: 13.5px; }
+}
+
+
+/* ---------- Jadwal Travel - dynamic notes ---------- */
+.schedule__note-card {
+  margin-top: 24px;
+  padding: 18px 22px;
+  border-radius: 18px;
+  background: rgba(232, 212, 154, 0.34);
+  color: var(--c-green-secondary);
+  font-size: 13.5px;
+  line-height: 1.6;
+}
+.schedule__note-card p { margin: 0; }
+.schedule__note-card p + p { margin-top: 4px; }
+
+/* ---------- CTA banner (gold, torn edges) ---------- */
+.cta-banner {
+  background: linear-gradient(135deg, var(--c-green-primary) 0%, var(--c-green-secondary) 65%, var(--c-gold-light) 130%);
+  color: var(--c-white);
+  padding: 76px 0;
+  text-align: center;
+  position: relative;
+}
+.cta-banner h2 { font-size: clamp(28px, 4.4vw, 42px); color: var(--c-white); }
+.cta-banner p { margin: 14px auto 0; max-width: 52ch; color: rgba(255,255,255,0.82); }
+.cta-banner .btn { margin-top: 26px; }
+.cta-banner .btn-primary { background: var(--c-gold); color: var(--c-dark); }
+.cta-banner .btn-primary:hover { background: var(--c-gold-light); }
+
+/* ---------- Story / Tentang section ---------- */
+.story { padding: 90px 0; background: var(--c-cream); }
+.story__grid { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; align-items: center; }
+.story__media { border-radius: var(--radius-lg); overflow: hidden; aspect-ratio: 4/3; box-shadow: var(--shadow-card); }
+.story__media img { width: 100%; height: 100%; object-fit: cover; }
+.story__copy .eyebrow { color: var(--c-green-secondary); }
+.story__copy h2 { margin-top: 12px; }
+.story__copy p { margin-top: 16px; opacity: 0.8; }
+.story__copy p + p { margin-top: 12px; }
+
+.service-tags { margin-top: 26px; display: flex; flex-wrap: wrap; gap: 10px; }
+.service-tags span {
+  padding: 9px 16px;
+  border-radius: var(--radius-pill);
+  background: var(--c-green-primary);
+  color: var(--c-gold-light);
+  font-size: 13.5px;
+  font-weight: 600;
+}
+
+@media (max-width: 900px) {
+  .story__grid { grid-template-columns: 1fr; }
+}
+
+/* ---------- Contact page ---------- */
+.contact-grid {
+  padding: 90px 0;
+  background: var(--c-cream);
+}
+.contact-grid__inner {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 48px;
+  align-items: start;
+}
+.contact-cards { display: grid; gap: 18px; }
+.contact-card {
+  background: var(--c-white);
+  border-radius: var(--radius-md);
+  padding: 22px 24px;
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+  box-shadow: var(--shadow-card);
+}
+.contact-card__icon {
+  flex-shrink: 0;
+  width: 46px; height: 46px;
+  border-radius: 50%;
+  background: var(--c-green-primary);
+  color: var(--c-gold);
+  display: flex; align-items: center; justify-content: center;
+}
+.contact-card h3 { font-family: var(--font-body); font-weight: 700; font-size: 16px; }
+.contact-card p { margin-top: 4px; font-size: 14px; opacity: 0.75; }
+.contact-card a.btn { margin-top: 10px; }
+
+.contact-form {
+  background: var(--c-white);
+  border-radius: var(--radius-lg);
+  padding: clamp(24px, 4vw, 40px);
+  box-shadow: var(--shadow-soft);
+}
+.contact-form h3 { font-size: 20px; }
+.contact-form p.hint { margin-top: 8px; font-size: 14px; opacity: 0.7; }
+.form-row { margin-top: 18px; display: grid; gap: 8px; }
+.form-row label { font-size: 13.5px; font-weight: 600; }
+.form-row input, .form-row select, .form-row textarea {
+  padding: 13px 16px;
+  border-radius: var(--radius-sm);
+  border: 1.5px solid rgba(15,61,46,0.18);
+  background: var(--c-cream);
+  color: var(--text-body);
+  width: 100%;
+}
+.form-row input:focus, .form-row select:focus, .form-row textarea:focus {
+  border-color: var(--c-green-secondary);
+}
+.contact-form .btn { margin-top: 22px; width: 100%; }
+
+@media (max-width: 900px) {
+  .contact-grid__inner { grid-template-columns: 1fr; }
+}
+
+
+/* PNG logo replacement */
+.brand__logo {
+  width: 48px;
+  height: auto;
+  display: block;
+  object-fit: contain;
+  margin-left: 12px;
+}
+
+.navbar .brand__logo {
+  max-height: 52px;
+}
+
+/* ---------- Jadwal Travel - route pills + schedule cards ---------- */
+.schedule__routes {
+  margin-top: 32px;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+  align-items: center;
+}
+
+.schedule-route {
+  position: relative;
+  min-height: 52px;
+  border: 1px solid rgba(35, 67, 52, 0.08);
+  border-radius: 999px;
+  background: var(--c-white);
+  color: var(--text-heading);
+  padding: 0 16px;
+  font: 600 13px/1.2 var(--font-body);
+  cursor: pointer;
+  box-shadow: 0 6px 18px rgba(35, 67, 52, 0.06);
+  transition: transform .2s ease, box-shadow .2s ease, background .2s ease;
+}
+
+.schedule-route:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 9px 22px rgba(35, 67, 52, 0.10);
+}
+
+.schedule-route.is-active {
+  background: var(--c-gold);
+  border-color: var(--c-gold);
+  box-shadow: 0 10px 24px rgba(206, 169, 47, 0.20);
+}
+
+.schedule-route b {
+  position: absolute;
+  top: -9px;
+  right: -5px;
+  padding: 5px 9px;
+  border-radius: 999px;
+  background: #17221e;
+  color: #fff;
+  font-size: 9px;
+  letter-spacing: .02em;
+}
+
+.schedule__cards {
+  margin-top: 42px;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.schedule-card {
+  min-height: 0;
+  padding: 22px 24px;
+  border-radius: 20px;
+  background: var(--c-white);
+  box-shadow: 0 9px 24px rgba(35, 67, 52, 0.07);
+}
+
+.schedule-card__time {
+  margin-bottom: 14px;
+  color: var(--c-gold);
+  font-size: clamp(28px, 3vw, 36px);
+  line-height: 1;
+  font-weight: 800;
+  letter-spacing: -.04em;
+}
+
+.schedule-card__meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 8px;
+  padding-top: 8px;
+  border-top: 1px solid rgba(35, 67, 52, 0.08);
+  color: var(--text-body);
+  font-size: 13px;
+  line-height: 1.35;
+}
+
+.schedule-card__meta span {
+  color: var(--c-green-secondary);
+  font-weight: 700;
+}
+
+.schedule-card__meta strong {
+  font-weight: 600;
+  text-align: right;
+}
+
+.schedule-card--empty {
+  grid-column: 1 / -1;
+  text-align: center;
+  color: var(--text-body);
+  display: grid;
+  place-items: center;
+}
+
+.schedule__action {
+  margin-top: 28px;
+  display: flex;
+  justify-content: flex-end;
+}
+
+@media (max-width: 1050px) {
+  .schedule__routes { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .schedule__cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (max-width: 680px) {
+  .schedule__routes {
+    grid-template-columns: 1fr;
+    gap: 10px;
+    margin-top: 24px;
+  }
+
+  .schedule-route {
+    min-height: 48px;
+    padding: 0 16px;
+    font-size: 13px;
+  }
+
+  .schedule__cards {
+    margin-top: 30px;
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .schedule-card {
+    padding: 20px;
+    border-radius: 18px;
+  }
+
+  .schedule-card__meta {
+    font-size: 12.5px;
+  }
+
+  .schedule__action { justify-content: stretch; }
+  .schedule__action .btn { width: 100%; text-align: center; }
+}
+

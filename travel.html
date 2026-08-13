@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Travel — Wolu Tour | Berangkat Nyaman, Sampai Tujuan</title>
+<meta name="description" content="Layanan travel antar kota Wolu Tour: nyaman, aman, dan praktis untuk perjalanan Anda. Pesan langsung via WhatsApp.">
+<meta name="theme-color" content="#234334">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Travel — Wolu Tour">
+<meta property="og:description" content="Layanan travel antar kota yang nyaman, aman, dan praktis bersama Wolu Tour.">
+<link rel="icon" type="image/png" href="images/logo/New logo.png">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/page.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Langsung ke konten</a>
+
+<header class="navbar">
+  <div class="container navbar__inner">
+    <a href="index.html" class="brand" aria-label="Wolu Tour — Beranda">
+      <img src="images/logo/New logo.png" alt="Wolu Tour" class="brand__logo">
+    </a>
+    <nav class="nav-links" id="primary-nav" aria-label="Navigasi utama">
+      <a href="travel.html" aria-current="page">Travel</a>
+      <a href="charter.html">Charter</a>
+      <a href="wisata.html">Wisata</a>
+    </nav>
+    <div class="navbar__cta">
+      <button class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="primary-nav" aria-label="Buka menu navigasi">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+<div class="nav-scrim" id="nav-scrim"></div>
+
+<main id="main">
+
+  <section class="hero">
+    <div class="container">
+      <div class="hero__panel">
+        <div class="hero__content">
+          <span class="eyebrow">Layanan Travel</span>
+          <h1>Berangkat Nyaman, Sampai Tujuan.</h1>
+          <p>Layanan travel antar kota yang nyaman, aman, dan praktis untuk perjalanan Anda.</p>
+          <a href="#" class="btn btn-primary" data-wa-message="Halo Wolu Tour, saya ingin menanyakan layanan Travel.">Pesan Travel</a>
+        </div>
+
+        <div class="hero__feature hero-carousel" data-render="hero-carousel" data-hero-page="travel" aria-label="Pilihan travel"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PROMO ============ -->
+  <section class="promo" id="promo">
+    <div class="container">
+      <div class="promo__head">
+        <span class="eyebrow">Promo</span>
+        <h2 class="section-heading">Promo Travel Wolu Tour</h2>
+      </div>
+      <div class="promo-grid" data-render="promotions">
+        <!-- Diisi otomatis oleh js/render.js dari data/promotions.js -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ HARGA ============ -->
+  <section class="pricing" id="harga">
+    <div class="container">
+      <div class="pricing__head">
+        <span class="eyebrow">Harga</span>
+        <h2 class="section-heading">Harga Travel</h2>
+        <p class="section-lede">Harga dapat berubah sewaktu-waktu — konfirmasi langsung ke tim kami via WhatsApp untuk info terbaru.</p>
+      </div>
+      <div class="pricing-grid" data-render="travel-prices">
+        <!-- Diisi otomatis oleh js/render.js dari data/travel-prices.js -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ JADWAL TRAVEL ============ -->
+  <section class="schedule" id="jadwal">
+    <div class="container">
+      <div class="schedule__head">
+        <span class="eyebrow">Jadwal</span>
+        <h2 class="section-heading">Jadwal Travel</h2>
+        <p class="section-lede">Pilih rute untuk melihat jadwal keberangkatan.</p>
+      </div>
+
+      <div class="schedule__routes" role="tablist" aria-label="Pilih rute travel">
+        <button class="schedule-route is-active" type="button" data-route="malang-juanda" role="tab" aria-selected="true">
+          Malang → Juanda
+        </button>
+        <button class="schedule-route" type="button" data-route="malang-surabaya" role="tab" aria-selected="false">
+          Malang → Surabaya
+        </button>
+        <button class="schedule-route" type="button" data-route="surabaya-malang" role="tab" aria-selected="false">
+          Surabaya → Malang
+        </button>
+        <button class="schedule-route" type="button" data-route="juanda-malang" role="tab" aria-selected="false">
+          Juanda → Malang
+        </button>
+      </div>
+
+      <div class="schedule__cards" data-render="schedule-cards">
+        <!-- Diisi otomatis oleh js/render.js dari data/travel-schedule.js -->
+      </div>
+
+      <div class="schedule__note-card" data-schedule-note aria-live="polite"></div>
+
+      <div class="schedule__action">
+        <a href="#" class="btn btn-primary btn-sm" data-wa-message="Halo Wolu Tour, saya ingin menanyakan jadwal Travel.">Tanya Jadwal ↗</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ KEUNGGULAN ============ -->
+  <section class="split">
+    <div class="container split__grid">
+      <div class="split__media">
+        <img src="https://placehold.co/700x525/2F5D45/F5F1E6?text=Armada+Travel+Wolu+Tour" alt="Armada travel Wolu Tour" loading="lazy" width="700" height="525">
+      </div>
+      <div class="split__copy">
+        <span class="eyebrow">Kenapa Pilih Kami</span>
+        <h2>Perjalanan yang Tenang Dari Awal Sampai Tujuan</h2>
+        <p>Kami mengutamakan kenyamanan dan ketepatan waktu di setiap keberangkatan, dengan driver yang profesional dan berpengalaman.</p>
+        <ul>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg> Tepat waktu sesuai jadwal</li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg> Driver profesional &amp; berpengalaman</li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg> Harga transparan tanpa biaya tersembunyi</li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg> Layanan jemput &amp; antar (door to door)</li>
+        </ul>
+        <a href="#" class="btn btn-gold" data-wa-message="Halo Wolu Tour, saya ingin menanyakan layanan Travel.">Pesan Travel</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CARA PESAN ============ -->
+  <section class="how-to" id="cara-pesan">
+    <div class="container">
+      <div class="how-to__head">
+        <span class="eyebrow">Cara Pesan</span>
+        <h2 class="section-heading">Cara Pesan Travel</h2>
+      </div>
+      <div class="how-to-grid">
+        <div class="how-to-step">
+          <span class="how-to-step__number">01</span>
+          <h3>Pilih Rute</h3>
+          <p>Pilih rute dan jadwal travel yang tersedia.</p>
+        </div>
+        <div class="how-to-step">
+          <span class="how-to-step__number">02</span>
+          <h3>Hubungi Kami</h3>
+          <p>Kirim detail perjalanan melalui WhatsApp.</p>
+        </div>
+        <div class="how-to-step">
+          <span class="how-to-step__number">03</span>
+          <h3>Konfirmasi</h3>
+          <p>Konfirmasi jadwal, jumlah penumpang, dan harga.</p>
+        </div>
+        <div class="how-to-step">
+          <span class="how-to-step__number">04</span>
+          <h3>Berangkat</h3>
+          <p>Nikmati perjalanan menuju tujuan Anda.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-banner">
+    <div class="container">
+      <h2 class="font-heading">Siap Berangkat Bersama Wolu Tour?</h2>
+      <p>Hubungi kami sekarang dan rasakan perjalanan yang nyaman, aman, dan praktis.</p>
+      <a href="#" class="btn btn-primary" data-wa-message="Halo Wolu Tour, saya ingin menanyakan layanan Travel.">Pesan Travel via WhatsApp</a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container footer__grid">
+    <div class="footer__about">
+      <a href="index.html" class="brand footer__brand">
+        <img src="images/logo/New logo.png" alt="Wolu Tour" class="brand__logo">
+        <span class="brand__text">Wolu Tour</span>
+      </a>
+      <p>Mau Jalan? Wolu-in Aja! Partner perjalanan Anda untuk travel, charter mobil, dan paket wisata — nyaman, aman, dan terpercaya.</p>
+      <div class="footer__social">
+        <a href="https://www.instagram.com/wolu.tour/" target="_blank" rel="noopener noreferrer" aria-label="Instagram Wolu Tour"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg></a>
+        <a href="#" aria-label="WhatsApp Wolu Tour" data-wa-message="Halo Wolu Tour, saya ingin menanyakan layanan Travel."><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.5 8.5 0 0 1-12.3 7.6L3 20l1.1-5.5A8.5 8.5 0 1 1 21 11.5Z"/></svg></a>
+      </div>
+    </div>
+    <nav class="footer__nav" aria-label="Tautan halaman">
+      <h4>Halaman</h4>
+      <ul class="footer__links">
+        <li><a href="index.html">Beranda</a></li>
+        <li><a href="travel.html">Travel</a></li>
+        <li><a href="charter.html">Charter Mobil</a></li>
+        <li><a href="wisata.html">Wisata</a></li>
+        <li><a href="tentang.html">Tentang Kami</a></li>
+        <li><a href="kontak.html">Kontak</a></li>
+      </ul>
+    </nav>
+    <nav class="footer__nav" aria-label="Layanan">
+      <h4>Layanan</h4>
+      <ul class="footer__links">
+        <li><a href="travel.html">Travel Reguler</a></li>
+        <li><a href="travel.html">Paket Kilat</a></li>
+        <li><a href="charter.html">Charter Mobil</a></li>
+        <li><a href="wisata.html">Paket Wisata</a></li>
+      </ul>
+    </nav>
+    <div class="footer__contactblock">
+      <h4>Kontak</h4>
+      <ul class="footer__contact">
+        <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.5 8.5 0 0 1-12.3 7.6L3 20l1.1-5.5A8.5 8.5 0 1 1 21 11.5Z"/></svg><a href="#" data-wa-message="Halo Wolu Tour, saya ingin menanyakan layanan Travel.">Chat via WhatsApp</a></li>
+        <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2Z"/><path d="m22 6-10 7L2 6"/></svg><span>info@wolutour.com</span></li>
+        <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg><span>Jl. Cempaka No.8, Pesanggrahan, Kec. Batu, Kota Batu, Jatim 65313</span></li>
+      </ul>
+    </div>
+  </div>
+  <div class="container footer__bottom">
+    <span>© <span data-year>2026</span> Wolu Tour. Seluruh hak cipta dilindungi.</span>
+    <span>Mau Jalan? Wolu-in Aja!</span>
+  </div>
+</footer>
+
+<a href="#" class="wa-float" data-wa-message="Halo Wolu Tour, saya ingin menanyakan layanan Travel." aria-label="Chat WhatsApp Wolu Tour">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.5 8.5 0 0 1-12.3 7.6L3 20l1.1-5.5A8.5 8.5 0 1 1 21 11.5Z"/></svg>
+  <span>Chat WhatsApp</span>
+</a>
+
+<nav class="service-nav" aria-label="Navigasi halaman Travel">
+  <div class="service-nav__list">
+    <a href="#promo"><span class="service-nav__dot" aria-hidden="true"></span>Promo</a>
+    <a href="#harga"><span class="service-nav__dot" aria-hidden="true"></span>Harga</a>
+    <a href="#jadwal"><span class="service-nav__dot" aria-hidden="true"></span>Jadwal</a>
+    <a href="#cara-pesan"><span class="service-nav__dot" aria-hidden="true"></span>Cara Pesan</a>
+  </div>
+</nav>
+
+<script src="data/config.js"></script>
+<script src="data/travel-prices.js"></script>
+<script src="data/travel-schedule.js"></script>
+<script src="data/promotions.js"></script>
+<script src="data/vehicles.js"></script>
+<script src="data/tours.js"></script>
+<script src="data/testimonials.js"></script>
+<script src="data/hero.js"></script>
+  <script src="js/render.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
